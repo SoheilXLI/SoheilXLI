@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08090B"/>
+      <stop offset=".52" stop-color="#111316"/>
+      <stop offset="1" stop-color="#08090A"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="180" y1="120" x2="1020" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".42" stop-color="#BFC3C8"/>
+      <stop offset="1" stop-color="#686E76"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D8DCE1" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#D8DCE1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#AEB4BC" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(500 0 0 260 1210 130)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#AAB2BC" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#AAB2BC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="520" rx="8" fill="url(#bg)"/>
+  <rect width="1600" height="520" rx="8" fill="url(#grid)"/>
+  <rect width="1600" height="520" rx="8" fill="url(#glow)"/>
+  <path d="M1120 -40L1570 410M1240 -40L1690 410M1000 80L1440 520" stroke="#D3D7DC" stroke-opacity=".08"/>
+  <path d="M1080 0H1600V520H1330L1080 270V0Z" fill="#FFFFFF" fill-opacity=".012"/>
+  <path d="M72 74H1528" stroke="url(#line)"/>
+  <path d="M72 446H1528" stroke="url(#line)"/>
+  <path d="M72 74V446" stroke="#D8DCE1" stroke-opacity=".18"/>
+  <text x="104" y="119" fill="#AEB4BC" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="5">INDEPENDENT DEVELOPER  /  ENGINEERING</text>
+  <text x="96" y="310" fill="url(#silver)" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="700" letter-spacing="-8">SOHEIL</text>
+  <rect x="104" y="344" width="68" height="2" fill="#D9DDE2"/>
+  <text x="190" y="352" fill="#C0C5CC" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="3">SOFTWARE DEVELOPER</text>
+  <text x="104" y="410" fill="#747B84" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">SYSTEMS  ·  SOFTWARE  ·  EXPERIMENTATION</text>
+  <g transform="translate(1280 260)">
+    <circle r="126" stroke="#D9DDE2" stroke-opacity=".13"/>
+    <circle r="98" stroke="#D9DDE2" stroke-opacity=".22"/>
+    <circle r="70" stroke="#D9DDE2" stroke-opacity=".35"/>
+    <path d="M-126 0H126M0-126V126" stroke="#D9DDE2" stroke-opacity=".13"/>
+    <path d="M-70 -70L70 70M70 -70L-70 70" stroke="#D9DDE2" stroke-opacity=".10"/>
+    <path d="M-34 -44L34 -44L54 0L34 44H-34L-54 0L-34 -44Z" stroke="#E3E6EA" stroke-opacity=".7" stroke-width="1.5"/>
+    <path d="M-17 -23H17L29 0L17 23H-17L-29 0L-17 -23Z" fill="#DDE1E6" fill-opacity=".10" stroke="#E3E6EA" stroke-opacity=".75"/>
+    <circle r="5" fill="#E5E8EC"/>
+  </g>
+  <text x="1450" y="418" fill="#777E87" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2" text-anchor="end">EST. / BUILD / REFINE</text>
+</svg>
